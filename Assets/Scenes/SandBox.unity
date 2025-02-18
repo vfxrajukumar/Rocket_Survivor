@@ -488,14 +488,6 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
-    - target: {fileID: 4239703067492077812, guid: e1a4931927e1d664dbfe9feda3875d41, type: 3}
-      propertyPath: m_Drag
-      value: 0.25
-      objectReference: {fileID: 0}
-    - target: {fileID: 4239703067492077812, guid: e1a4931927e1d664dbfe9feda3875d41, type: 3}
-      propertyPath: m_Constraints
-      value: 56
-      objectReference: {fileID: 0}
     - target: {fileID: 5377312728086888714, guid: e1a4931927e1d664dbfe9feda3875d41, type: 3}
       propertyPath: m_LocalPosition.x
       value: -25
@@ -534,6 +526,14 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5377312728086888714, guid: e1a4931927e1d664dbfe9feda3875d41, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7414721660941135215, guid: e1a4931927e1d664dbfe9feda3875d41, type: 3}
+      propertyPath: Loop
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7414721660941135215, guid: e1a4931927e1d664dbfe9feda3875d41, type: 3}
+      propertyPath: m_PlayOnAwake
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 8063017450826182246, guid: e1a4931927e1d664dbfe9feda3875d41, type: 3}
