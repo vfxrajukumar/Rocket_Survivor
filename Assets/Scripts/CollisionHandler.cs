@@ -1,4 +1,5 @@
 using UnityEngine;
+using UnityEngine.SceneManagement;
 
 public class CollisionHandler : MonoBehaviour
 {
@@ -10,14 +11,31 @@ public class CollisionHandler : MonoBehaviour
                 Debug.Log("This Object is Friendly");
                 break;
             case "Finish":
-                Debug.Log("Congrats you completed this level");
+                LoadNextLevel();
                 break;
             case "Fuel":
                 Debug.Log("This Object is Fuel");
                 break;
             default:
-                Debug.Log("Sorry, You Blew up");
+                ReloadLevel();
                 break;
         }
     }
+    void LoadNextLevel()
+    {
+        int currentSceneIndex = SceneManager.GetActiveScene().buildIndex;
+        int nextSceneIndex = currentSceneIndex + 1;
+        if (nextSceneIndex == SceneManager.sceneCountInBuildSettings)
+        {
+           nextSceneIndex =  0;
+        }
+        SceneManager.LoadScene(nextSceneIndex);  
+    }
+
+    void ReloadLevel()
+    { 
+        int currentSceneIndex = SceneManager.GetActiveScene().buildIndex;
+        SceneManager.LoadScene(currentSceneIndex);
+    }
+    
 }
