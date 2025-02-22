@@ -4,8 +4,13 @@ using UnityEngine;
 
 public class Movement : MonoBehaviour
 {
+    //PARAMETERS - for tuning,typically set in the editior
+    //CACHE - e.g. refrence for readability or speed
+    //STATE - private instance (member) variables
+
     [SerializeField] float mainThrust = 100f;
     [SerializeField] float rotationThrust = 100f;
+    [SerializeField] AudioClip mainEngine;
     Rigidbody rb;
     AudioSource audioSource;
     // Start is called before the first frame update
@@ -28,7 +33,7 @@ public class Movement : MonoBehaviour
             rb.AddRelativeForce(Vector3.up * mainThrust * Time.deltaTime);
             if(!audioSource.isPlaying)
             {
-            audioSource.Play();
+            audioSource.PlayOneShot(mainEngine);
             }
         }
          else

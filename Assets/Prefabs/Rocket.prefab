@@ -123,6 +123,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   mainThrust: 1000
   rotationThrust: 100
+  mainEngine: {fileID: 8300000, guid: 1c30cf5c769bd3d46b9756076f8f0a64, type: 3}
 --- !u!54 &4239703067492077812
 Rigidbody:
   m_ObjectHideFlags: 0
@@ -160,7 +161,7 @@ AudioSource:
   m_Enabled: 1
   serializedVersion: 4
   OutputAudioMixerGroup: {fileID: 0}
-  m_audioClip: {fileID: 8300000, guid: 1c30cf5c769bd3d46b9756076f8f0a64, type: 3}
+  m_audioClip: {fileID: 0}
   m_PlayOnAwake: 0
   m_Volume: 1
   m_Pitch: 1
@@ -258,3 +259,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ab8434fc9097b0842b127194eb6f0a98, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  LevelLoadDelay: 2
+  success: {fileID: 8300000, guid: 2c6f960018b78ee4780dce56d0ef308c, type: 3}
+  crash: {fileID: 8300000, guid: f1b42f6fafbe1154c827c3a2db9cd7ac, type: 3}

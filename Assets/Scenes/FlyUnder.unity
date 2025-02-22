@@ -308,23 +308,6 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 4.667, y: 0, z: 0}
---- !u!1 &1465010390 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 8063017450826182246, guid: e1a4931927e1d664dbfe9feda3875d41, type: 3}
-  m_PrefabInstance: {fileID: 6393291814499889755}
-  m_PrefabAsset: {fileID: 0}
---- !u!114 &1465010398
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1465010390}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: ab8434fc9097b0842b127194eb6f0a98, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
 --- !u!1001 &1263293367317116401
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -565,14 +548,6 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 7414721660941135215, guid: e1a4931927e1d664dbfe9feda3875d41, type: 3}
-      propertyPath: Loop
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 7414721660941135215, guid: e1a4931927e1d664dbfe9feda3875d41, type: 3}
-      propertyPath: m_PlayOnAwake
-      value: 0
-      objectReference: {fileID: 0}
     - target: {fileID: 8063017450826182246, guid: e1a4931927e1d664dbfe9feda3875d41, type: 3}
       propertyPath: m_Name
       value: Rocket
@@ -580,10 +555,7 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents:
-    - targetCorrespondingSourceObject: {fileID: 8063017450826182246, guid: e1a4931927e1d664dbfe9feda3875d41, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 1465010398}
+    m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: e1a4931927e1d664dbfe9feda3875d41, type: 3}
 --- !u!1001 &7304561488942559233
 PrefabInstance:
