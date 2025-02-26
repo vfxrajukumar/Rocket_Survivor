@@ -22,62 +22,84 @@ public class Movement : MonoBehaviour
     // Start is called before the first frame update
     void Start()
     {
-        rb = GetComponent<Rigidbody>();
-        audioSource = GetComponent<AudioSource>();
+    rb = GetComponent<Rigidbody>();
+    audioSource = GetComponent<AudioSource>();
     }
 
     // Update is called once per frame
     void Update()
     {
-        ProcessThrust();
-        ProcessRotation();
+    ProcessThrust();
+    ProcessRotation();
     }
     void ProcessThrust()
     {
-        if (Input.GetKey(KeyCode.W))
-        {
-            rb.AddRelativeForce(Vector3.up * mainThrust * Time.deltaTime);
-            if (!audioSource.isPlaying)
+            if (Input.GetKey(KeyCode.W))
             {
-                audioSource.PlayOneShot(mainEngine);
+            startThrusting();
             }
-            if (!mainEngineParticles.isPlaying)
+            else
             {
-                mainEngineParticles.Play();
-            }
-        }
-         else
-            {
-                audioSource.Stop();
-                mainEngineParticles.Stop();
+            stopThrusting();    
             }
     }
     void ProcessRotation()
     {
-        if (Input.GetKey(KeyCode.A))
-        {
-            ApplyRotaion(rotationThrust);
-            if (!rightThrusterParticles.isPlaying)
-                {
-                  rightThrusterParticles.Play();
-                }
-        }
-        
-        else if (Input.GetKey(KeyCode.D))
-        {
-            ApplyRotaion(-rotationThrust);
-            if (!leftThrusterParticles.isPlaying)
-                 {
-                 leftThrusterParticles.Play();
-                 }
-        }  
-        else
-        {
-            rightThrusterParticles.Stop();
-            leftThrusterParticles.Stop();
-        } 
-            
+            if (Input.GetKey(KeyCode.A))
+            {
+            RotateLeft();
+            }
+            else if (Input.GetKey(KeyCode.D))
+            {
+            RotateRight();
+            }  
+            else
+            {
+            stopRotation();
+            } 
     }
+
+
+    void startThrusting()
+    {
+        rb.AddRelativeForce(Vector3.up * mainThrust * Time.deltaTime);
+            if (!audioSource.isPlaying)
+            {
+            audioSource.PlayOneShot(mainEngine);
+            }
+            if (!mainEngineParticles.isPlaying)
+            {
+            mainEngineParticles.Play();
+            }
+    }
+    void stopThrusting()
+    {
+            audioSource.Stop();
+            mainEngineParticles.Stop();
+    }
+    void RotateLeft()
+    {
+        ApplyRotaion(rotationThrust);
+            if (!rightThrusterParticles.isPlaying)
+            {
+            rightThrusterParticles.Play();
+            }
+    }   
+    void RotateRight()
+    {
+        ApplyRotaion(-rotationThrust);
+            if (!leftThrusterParticles.isPlaying)
+            {
+            leftThrusterParticles.Play();
+            }
+    }
+    void stopRotation()
+    {
+        rightThrusterParticles.Stop();
+        leftThrusterParticles.Stop();
+    }
+
+
 
     void ApplyRotaion(float rotationThisFrame)
     {
