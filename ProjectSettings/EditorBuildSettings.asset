@@ -6,9 +6,12 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
-    path: Assets/Scenes/FlyOver.unity
+    path: Assets/Scenes/Level 01.unity
     guid: 9fc0d4010bbf28b4594072e72b8655ab
   - enabled: 1
-    path: Assets/Scenes/FlyUnder.unity
+    path: Assets/Scenes/Level 02.unity
     guid: dfe6ad74dcdf81a47bffc33ea87afacc
+  - enabled: 1
+    path: Assets/Scenes/Level 03.unity
+    guid: 37908a40bc7335d4faf3f3066e509d4f
   m_configObjects: {}
