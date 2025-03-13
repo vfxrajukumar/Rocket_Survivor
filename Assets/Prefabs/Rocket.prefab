@@ -701,6 +701,7 @@ GameObject:
   - component: {fileID: 7414721660941135215}
   - component: {fileID: 2380797675205009564}
   - component: {fileID: 5773644150842905189}
+  - component: {fileID: 7431496024422739226}
   m_Layer: 0
   m_Name: Rocket
   m_TagString: Untagged
@@ -757,7 +758,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   mainThrust: 1000
-  rotationThrust: 150
+  rotationThrust: 125
   mainEngine: {fileID: 8300000, guid: 1c30cf5c769bd3d46b9756076f8f0a64, type: 3}
   mainEngineParticles: {fileID: 6495233275074640179}
   leftThrusterParticles: {fileID: 2971096849056447792}
@@ -923,6 +924,18 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 0.5426242, y: 0.5039126, z: 0.48904714}
   m_Center: {x: -0.0014712017, y: -0.00042000186, z: -0.012007157}
+--- !u!114 &7431496024422739226
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8063017450826182246}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c2523318718349c4f84f6e73bdee30c5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
 --- !u!1001 &2388674473030591314
 PrefabInstance:
   m_ObjectHideFlags: 0
